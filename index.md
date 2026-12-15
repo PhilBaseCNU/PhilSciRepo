@@ -14,7 +14,17 @@ layout: default
 
 ### Resources for philosophy of science
 
-* How to <a href="assets/Citing.pdf">cite</a>
+* Philosophy of science <a href="assets/Textbook.pdf">textbook</a>
+
+* Philosophy of science <a href="assets/Glossary.pdf">glossary</a>
+
+* Philosophy of science <a href="assets/Areas.pdf">research areask</a>
+
+* Philosophy of science <a href="assets/Handbook.pdf">handbook</a>
+
+* <a href="assets/History.pdf">History</a> of philosophy of science
+
+* Philosophy of science <a href="assets/Textbook.pdf">textbook</a>
 
 ### Resources for philosophy in general
 
