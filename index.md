@@ -38,6 +38,6 @@ layout: default
 
 * Routledge encyclopedia of philosophy: <a href="assets/Encyclopedia1.pdf">The first half</a>,  <a href="assets/Encyclopedia2.pdf">The second half</a>
 
-* Up to date <a href= "https://plato.stanford.edu/"  >literature review</a>
+* Up to date <a href= "https://plato.stanford.edu/"  >literature reviews</a>
 
 
