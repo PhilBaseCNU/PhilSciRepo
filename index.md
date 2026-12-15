@@ -12,6 +12,8 @@ layout: default
 
 * How to conduct <a href="assets/Research.pdf">research</a>
 
+<br>
+
 ### Resources for philosophy of science
 
 * Philosophy of science <a href="assets/Textbook.pdf">textbook</a>
@@ -25,6 +27,8 @@ layout: default
 * <a href="assets/History.pdf">History</a> of philosophy of science
 
 * A historical <a href="assets/CaseStudy.pdf">case study</a> of science
+
+<br>
 
 ### Resources for philosophy in general
 
