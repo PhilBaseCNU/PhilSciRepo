@@ -8,6 +8,10 @@ layout: default
 
 * How to <a href="assets/Writing.pdf">write</a>
 
+* How to <a href="assets/Citing.pdf">cite</a>
+
+* How to conduct <a href="assets/Research.pdf">research</a>
+
 Text can be **bold**, _italic_, ~~strikethrough~~ or `keyword`.
 
 [Link to another page](./another-page.html).
