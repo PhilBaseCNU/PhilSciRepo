@@ -40,4 +40,6 @@ layout: default
 
 * Up to date <a href= "https://plato.stanford.edu/"  >literature reviews</a>
 
-<br>
+<br
+
+  * * *
