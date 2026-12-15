@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Basic academic skills
+### Basic academic skills
 
 * How to <a href="assets/Reading.pdf">read</a>
 
@@ -14,7 +14,7 @@ layout: default
 
 <br>
 
-## Resources for philosophy of science
+### Resources for philosophy of science
 
 * Philosophy of science <a href="assets/Textbook.pdf">textbook</a>
 
@@ -30,7 +30,7 @@ layout: default
 
 <br>
 
-## Resources for philosophy in general
+### Resources for philosophy in general
 
 * Useful <a href="assets/FormalTools.pdf">formal tools</a>
 
