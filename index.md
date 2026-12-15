@@ -6,7 +6,7 @@ layout: default
 
 * How to <a href="assets/Reading.pdf">read</a>
 
-* How to <a href="assets/Writing.pdf">write</a>
+* How to <a href="assets/Writing.pdf">write</a>. <a href="assets/GoodWriting.pdf">This book</a> is an example of clear writing.
 
 * How to <a href="assets/Citing.pdf">cite</a>
 
