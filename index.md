@@ -2,9 +2,11 @@
 layout: default
 ---
 
-* How to <a href="assets/Reading.pdf">read</a>
+### The basics
 
 * How to <a href="assets/Reading.pdf">read</a>
+
+* How to <a href="assets/Writing.pdf">write</a>
 
 Text can be **bold**, _italic_, ~~strikethrough~~ or `keyword`.
 
