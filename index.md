@@ -24,9 +24,15 @@ layout: default
 
 * <a href="assets/History.pdf">History</a> of philosophy of science
 
-* Philosophy of science <a href="assets/Textbook.pdf">textbook</a>
+* A historical <a href="assets/CaseStudy.pdf">case study</a> of science
 
 ### Resources for philosophy in general
+
+* Useful <a href="assets/FormalTools.pdf">formal tools</a>
+
+* Oxford <a href="assets/Dictionary.pdf">dictionary</a> of philosophy
+
+* Routledge encyclopedia of philosophy: <a href="assets/Encyclopedia1.pdf">The first half</a>,  <a href="assets/Encyclopedia2.pdf">The second half</a>
 
 * How to <a href="assets/Citing.pdf">cite</a>
 
