@@ -2,7 +2,7 @@
 layout: default
 ---
 
-### Basic skills
+### Basic academic skills
 
 * How to <a href="assets/Reading.pdf">read</a>
 
