@@ -20,7 +20,7 @@ layout: default
 
 * Philosophy of science <a href="assets/Glossary.pdf">glossary</a>
 
-* Philosophy of science <a href="assets/Areas.pdf">research areask</a>
+* Philosophy of science <a href="assets/Areas.pdf">research areas</a>
 
 * Philosophy of science <a href="assets/Handbook.pdf">handbook</a>
 
