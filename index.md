@@ -12,6 +12,14 @@ layout: default
 
 * How to conduct <a href="assets/Research.pdf">research</a>
 
+### Resources for philosophy of science
+
+* How to <a href="assets/Citing.pdf">cite</a>
+
+### Resources for philosophy in general
+
+* How to <a href="assets/Citing.pdf">cite</a>
+
 Text can be **bold**, _italic_, ~~strikethrough~~ or `keyword`.
 
 [Link to another page](./another-page.html).
