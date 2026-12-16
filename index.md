@@ -34,6 +34,8 @@ layout: default
 
 * Useful <a href="assets/FormalTools.pdf">formal tools</a>
 
+* Philosophical <a href="assets/Concepts.pdf">concepts and methods</a>
+
 * Oxford <a href="assets/Dictionary.pdf">dictionary</a> of philosophy
 
 * Routledge encyclopedia of philosophy: <a href="assets/Encyclopedia1.pdf">The first half</a>,  <a href="assets/Encyclopedia2.pdf">The second half</a>
